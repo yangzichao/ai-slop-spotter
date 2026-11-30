@@ -1,0 +1,11 @@
+{
+  "name": "ai-slop-spotter",
+  "private": true,
+  "description": "Flag the passages in a draft that sound AI-written, without rewriting them.",
+  "license": "MIT",
+  "repository": "github:yangzichao/ai-slop-spotter",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": ["./"]
+  }
+}

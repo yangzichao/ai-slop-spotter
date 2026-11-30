@@ -1,0 +1,12 @@
+{
+  "name": "ai-slop-spotter",
+  "description": "Flag the passages in a draft that sound AI-written, without rewriting them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Zichao Yang"
+  },
+  "homepage": "https://github.com/yangzichao/ai-slop-spotter",
+  "repository": "https://github.com/yangzichao/ai-slop-spotter",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "ai-tells", "prose", "latex", "lint"]
+}

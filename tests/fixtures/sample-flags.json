@@ -1,0 +1,28 @@
+{
+  "flags": [
+    {
+      "quote": "Our method is not just a faster solver; it is a new way to think about sparse systems.",
+      "pattern": 1,
+      "name": "Not X but Y",
+      "fix": "Say what the solver does differently."
+    },
+    {
+      "quote": "Additionally, the results \\emph{underscore} the pivotal role of preconditioning",
+      "pattern": 12,
+      "name": "Overused AI words",
+      "fix": "Three list words in one sentence; say what the results show."
+    },
+    {
+      "quote": "That is the real win.",
+      "pattern": 2,
+      "name": "One-line closers and dramatic fragments",
+      "fix": "Cut the closer."
+    },
+    {
+      "quote": "This sentence is not in the file.",
+      "pattern": 13,
+      "name": "Inflated significance",
+      "fix": "Never located."
+    }
+  ]
+}

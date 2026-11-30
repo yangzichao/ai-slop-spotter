@@ -1,0 +1,45 @@
+name: Flag problem
+description: A flag was wrong, a tell was missed, or a flag landed in the wrong place.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What went wrong
+      options:
+        - It flagged text a careful writer would keep
+        - It missed a tell
+        - The quote or the fix was wrong
+        - The SARIF squiggle or Overleaf comment landed in the wrong place
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Input text
+      description: The text or file you gave AI Slop Spotter. Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: call
+    attributes:
+      label: How you called it
+      description: The agent and model you used, and your exact prompt.
+      placeholder: "Claude Code, Opus 5.5: /ai-slop-spotter then pasted the text"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The flags it returned.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have done
+      description: Quote the passage and say what a careful editor would do. Name the pattern number if you know it.
+    validations:
+      required: true

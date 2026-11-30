@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas, and thanks
+    url: https://github.com/yangzichao/ai-slop-spotter/discussions
+    about: Ask how to use AI Slop Spotter, share results, or say thanks.
+  - name: Is my text AI-written?
+    url: https://github.com/yangzichao/ai-slop-spotter#ai-slop-spotter
+    about: AI Slop Spotter is not an AI detector. It flags passages a reader would find AI-sounding.

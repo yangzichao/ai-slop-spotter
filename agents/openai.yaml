@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Slop Spotter"
+  short_description: "Show which passages sound AI-written, and why"
+  default_prompt: "Use $ai-slop-spotter to flag the AI-sounding passages in this text without rewriting it."

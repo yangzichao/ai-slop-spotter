@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ai-slop-spotter",
+  "owner": {
+    "name": "Zichao Yang",
+    "url": "https://github.com/yangzichao"
+  },
+  "description": "Install AI Slop Spotter as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "ai-slop-spotter",
+      "source": "./",
+      "description": "Flag the passages in a draft that sound AI-written, without rewriting them.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "ai-tells", "prose", "latex", "lint"]
+    }
+  ]
+}
