@@ -1,10 +1,10 @@
 # G. Plain style
 
-People break these rules too, but model drafts break them constantly, and each one makes the reader work harder for the same fact. Apply them to reference, technical, and explanatory text. In informal text, and wherever the writer's sample does otherwise, the Voice rules win.
+People break these rules too, and each one makes the reader work harder for the same fact. Apply them to reference, technical, and explanatory text. In informal text, and wherever the writer's sample does otherwise, the Voice rules win.
 
-## 27. Fancy words, filler, and empty adverbs
+## 29. Fancy words, filler, and empty adverbs
 
-**Watch for:** utilize, leverage, facilitate, commence, endeavor, due to the fact that, the fact that, at this point in time, it is important to note that, it is worth noting that; significantly and dramatically where the text has the number. "Very", "really", and "in order to" are not tells: the best pre-2023 engineering posts use them more often than AI drafts do. Cut them only when they add nothing in a sentence you are already rewriting.
+**Watch for:** utilize, leverage, facilitate, commence, endeavor, due to the fact that, the fact that, at this point in time, it is important to note that, it is worth noting that; significantly and dramatically where the text has the number. All of these are weak alone. In 180 passages written before 2022 and then reworked by current models, the models took out "in order to", "due to", and "additionally" far more often than they put them in, so one "leverage" or "it is worth noting that" usually marks a person. "Very", "really", and "in order to" are not tells: the best pre-2023 engineering posts use them more often than AI drafts do. Cut them only when they add nothing in a sentence you are already rewriting.
 
 **Problem:** A long word or a filler phrase costs the reader more for the same meaning. Use the plain word: *use*, *help*, *start*, *try*, *to*, *because*, *now*. Cut the adverb, use a stronger verb, or give the number the adverb stands for when the text has it. *Significantly* keeps its statistical sense.
 
@@ -14,7 +14,7 @@ People break these rules too, but model drafts break them constantly, and each o
 **After:**
 > With the cache, latency dropped from 120 ms to 40 ms.
 
-## 28. Metaphor nouns and figurative verbs
+## 30. Metaphor nouns and figurative verbs
 
 **Watch for:** substrate, wedge, nexus, scaffolding, paradigm, ratchet, north star, flywheel, lever, and vector, primitive, harness, or surface used figuratively; unlock, unleash, supercharge, empower; code that "fights" or "lies". Everyday technical phrasing such as a network that "knows" a route or a tool that "surfaces" errors is fine.
 
@@ -26,7 +26,7 @@ People break these rules too, but model drafts break them constantly, and each o
 **After:**
 > Every webhook goes through the retry queue. The parser fails without a closing tag, and this change makes deploys faster.
 
-## 29. Rotating synonyms
+## 31. Rotating synonyms
 
 **Problem:** The text calls one thing by several names (the CLI, the tool, the utility, the program) to avoid repeating a word. The reader then wonders whether these are different things, and in technical text a different word usually does mean a different thing. Pick one name and repeat it, or use a pronoun when the referent is clear.
 
@@ -36,7 +36,7 @@ People break these rules too, but model drafts break them constantly, and each o
 **After:**
 > Install the CLI. Once the CLI is on your PATH, it reads its config from `~/.foo` and caches results there.
 
-## 30. False ranges
+## 32. False ranges
 
 **Watch for:** from X to Y, everything from X to Y, ranging from X to Y
 
@@ -48,11 +48,11 @@ People break these rules too, but model drafts break them constantly, and each o
 **After:**
 > The platform ingests logs. (Cut "team morale" unless the text says how the platform affects it.)
 
-## 31. Drumroll colons
+## 33. Drumroll colons
 
 **Watch for:** The answer is simple:, Here's the catch:, One problem:, The result:, The fix?
 
-**Problem:** A colon in mid-sentence sets up a reveal instead of introducing a list, an example, or an elaboration. It is the punctuation form of §4. State the point. A colon before a list, an example, a definition, or a clause that explains the one before it is fine. *Weak alone.*
+**Problem:** A colon in mid-sentence sets up a reveal instead of introducing a list, an example, or an elaboration. It is the punctuation form of §2. State the point. A colon before a list, an example, a definition, or a clause that explains the one before it is fine. *Weak alone.*
 
 **Before:**
 > The answer is simple: cache the response. The catch: it goes stale.
@@ -60,17 +60,7 @@ People break these rules too, but model drafts break them constantly, and each o
 **After:**
 > Cache the response, but expect it to go stale.
 
-## 32. Overloaded sentences
-
-**Problem:** Clauses pile up with *which*, *while*, *and*, and semicolons until the reader has to reread the sentence. Give each idea its own sentence, and split any sentence a reader would reread. Keep a long sentence that reads in one pass. Splitting must not drop a clause.
-
-**Before:**
-> The migration, which runs nightly and which moved off the main cluster last quarter while the team rewrote the scheduler, now takes 40 minutes, which is within budget.
-
-**After:**
-> The migration runs nightly. It moved off the main cluster last quarter, while the team rewrote the scheduler. It now takes 40 minutes, which is within budget.
-
-## 33. Telegraphic notes
+## 34. Telegraphic notes
 
 **Watch for:** dropped articles and verbs ("Config loaded, cache warm, ready"), arrows used as verbs (A → B), unexplained abbreviations (w/, b/c, impl, cfg), and slash pairs standing in for a relationship (read/write path)
 
@@ -82,7 +72,7 @@ People break these rules too, but model drafts break them constantly, and each o
 **After:**
 > The auth service calls the token service. Its config comes from environment variables because it holds secrets.
 
-## 34. Sentences that fit anyone's document
+## 35. Sentences that fit anyone's document
 
 **Watch for:** is a key consideration, offers flexibility and scalability, provides a seamless experience, makes it easy to, feels faster, best practices
 

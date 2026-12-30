@@ -21,8 +21,8 @@ from pathlib import Path
 TOOL_NAME = "ai-slop-spotter"
 TOOL_URI = "https://github.com/yangzichao/ai-slop-spotter"
 SARIF_SCHEMA = "https://json.schemastore.org/sarif-2.1.0.json"
-PATTERN_COUNT = 34  # Patterns in SKILL.md, numbered 1 to 34.
-STRONGEST_PATTERN_LAST = 5  # §1 to §5 earn a flag on one sighting, so they show as warnings.
+PATTERN_COUNT = 35  # Patterns in SKILL.md, numbered 1 to 35.
+STRONGEST_PATTERN_LAST = 6  # §1 to §6 earn a flag on one sighting, so they show as warnings.
 QUOTE_PREVIEW_LENGTH = 60  # Characters of a missing quote to print in the report.
 
 

@@ -45,8 +45,8 @@ with tempfile.TemporaryDirectory() as folder:
     code_points_before = line_8.index("That is the real win.")
     check(regions[2]["startColumn"] == code_points_before + 2, f"flag 3 column: {regions[2]}")
     check([result["level"] for result in results] == ["warning", "note", "warning"],
-          "levels must be warning for §1 to §5 and note otherwise")
+          "levels must be warning for §1 to §6 and note otherwise")
     rule_ids = [rule["id"] for rule in log["runs"][0]["tool"]["driver"]["rules"]]
-    check(rule_ids == ["ai-tell-01", "ai-tell-02", "ai-tell-12"], f"rules: {rule_ids}")
+    check(rule_ids == ["ai-tell-03", "ai-tell-04", "ai-tell-14"], f"rules: {rule_ids}")
 
 print("flags-to-sarif.py passed")

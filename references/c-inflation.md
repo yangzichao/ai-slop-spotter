@@ -2,7 +2,7 @@
 
 The fact underneath is usually sound. Keep it and remove the dressing.
 
-## 12. Overused AI words
+## 14. Overused AI words
 
 **Watch for:** additionally, align with, bolstered, crucial, deep dive, delve, enduring, enhance, garner, gate/gated/gating (figurative; keep technical uses), highlight (verb), interplay, intricate/intricacies, key (adjective), landscape (abstract noun), meticulous/meticulously, pivotal, quietly, robust (figurative; keep technical uses), showcase, tapestry (abstract noun), testament, underscore (verb), valuable, vibrant
 
@@ -42,7 +42,11 @@ These words follow the same cluster rule as the list above. The later posts are 
 
 Their replacements are the plain words the earlier posts used more: get ("to get" in 37% of posts before, 19% after), easy (35% to 19%), make sure (26% to 12%), a lot of (28% to 17%), wanted to (21% to 10%), hard to (13% to 5%), you can (48% to 32%). Usually the fix is the specific claim: "enhanced logging" becomes "logs now include the request ID".
 
-## 13. Inflated significance
+### Words that current models add and remove
+
+Current models have moved on from most of the words above. Claude Sonnet 5.6, Haiku 5.5, and Opus 5.6 polished, rewrote, or wrote up from notes 180 passages first written before November 2022. They kept removing "in order to" (from 16 passages, added to 2), dashes (30 and 0), "a lot" (11 and 0), and "additionally" (8 and 0). They kept adding "across" (to 20 passages, removed from 2), "yields" (14 and 0), "lets" (11 and 0), "rather than" (15 and 3), and a "therefore" in mid-sentence (21 and 1). These quiet words are too common to flag, even in clusters. Remember them for one reason: a text with no list words and no dashes can still be full of §1 to §3.
+
+## 15. Inflated significance
 
 **Watch for:** stands as a testament, a pivotal or crucial moment, plays a key role, marking or shaping the, underscores its importance, reflects a broader, enduring or lasting legacy, setting the stage for, evolving landscape, indelible mark; Despite these challenges... continues to thrive, Challenges and Legacy, Future Outlook, Awards and recognition; the future looks bright, exciting times ahead, a step in the right direction
 
@@ -66,7 +70,7 @@ Their replacements are the plain words the earlier posts used more: get ("to get
 **After:**
 > (Cut the paragraph. End on the last concrete fact.)
 
-## 14. Vague connection or association
+## 16. Vague connection or association
 
 **Watch for:** associated with, in association with, connected to, in connection with, linked to, tied to
 
@@ -78,7 +82,7 @@ Their replacements are the plain words the earlier posts used more: get ("to get
 **After:**
 > He founded and conducts the Rajhans Orchestra. The concerts were part of the celebrations of Pakistan's 50th anniversary.
 
-## 15. Shallow -ing phrases
+## 17. Shallow -ing phrases
 
 **Watch for:** highlighting, underscoring, emphasizing, ensuring, reflecting, symbolizing, contributing to, cultivating, fostering, encompassing, showcasing
 
@@ -90,7 +94,7 @@ Their replacements are the plain words the earlier posts used more: get ("to get
 **After:**
 > The temple is painted blue, green, and gold to evoke Texas bluebonnets and the Gulf of Mexico.
 
-## 16. Sales language
+## 18. Sales language
 
 **Watch for:** rich (figurative), profound, exemplifies, commitment to, natural beauty, nestled, in the heart of, groundbreaking (figurative), renowned, featuring, diverse array, breathtaking, must-visit, stunning
 
@@ -102,7 +106,7 @@ Their replacements are the plain words the earlier posts used more: get ("to get
 **After:**
 > Alamata Raya Kobo is a town in the Gonder region of Ethiopia.
 
-## 17. Borrowed authority
+## 19. Borrowed authority
 
 **Watch for:** experts argue, observers have cited, industry reports, some critics, several publications; cited, featured, or profiled in [a list of outlets], trade publications, independent coverage; active social media presence, over N followers
 
@@ -120,7 +124,7 @@ Their replacements are the plain words the earlier posts used more: get ("to get
 **After:**
 > In a 2024 New York Times interview, she argued that AI regulation should focus on outcomes rather than methods.
 
-## 18. Avoiding is, are, and has
+## 20. Avoiding is, are, and has
 
 **Watch for:** serves as, stands as, functions as, operates as, marks [a]; boasts, features [a]. "Represents" and "offers" in their literal sense (a diagram represents the values; the API offers two modes) are fine.
 

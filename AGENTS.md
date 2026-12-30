@@ -10,7 +10,7 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 
 ## Key files
 
-- `SKILL.md` is the source of truth and the repo's only skill file. It contains portable YAML metadata, the workflow, and 34 numbered patterns grouped in seven sections and ordered by strength.
+- `SKILL.md` is the source of truth and the repo's only skill file. It contains portable YAML metadata, the workflow, and 35 numbered patterns grouped in seven sections and ordered by strength.
 - `references/a-staging.md` to `references/g-plain-style.md` hold each section's full trigger lists and before/after examples. `references/flags-json.md` gives the flags file shape.
 - `scripts/flags-to-sarif.py` turns a flags file into a SARIF 2.1.0 log. It uses only the Python standard library.
 - `tests/test-flags-to-sarif.py` checks the script against `tests/fixtures/`.

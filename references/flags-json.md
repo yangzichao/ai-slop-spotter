@@ -7,7 +7,7 @@ Step 6 writes the flags to a JSON file in this shape. `scripts/flags-to-sarif.py
   "flags": [
     {
       "quote": "It's not just a feature; it's a whole new way to collaborate.",
-      "pattern": 1,
+      "pattern": 4,
       "name": "Not X but Y",
       "fix": "State what the feature does."
     }
@@ -17,7 +17,7 @@ Step 6 writes the flags to a JSON file in this shape. `scripts/flags-to-sarif.py
 
 - `flags`: the flags in the order their passages appear in the source.
 - `quote`: the exact source text, markup included. Line breaks and runs of spaces may differ from the source; the script matches any whitespace run to any other.
-- `pattern`: the pattern number, 1 to 34.
+- `pattern`: the pattern number, 1 to 35.
 - `name`: the pattern name as SKILL.md gives it.
 - `fix`: the one-line fix.
 

@@ -2,7 +2,7 @@
 
 Remove these outright.
 
-## 22. Chatbot residue
+## 24. Chatbot residue
 
 **Watch for:** I hope this helps, Of course!, Certainly!, Great question!, You're absolutely right, Would you like..., Want me to...?, Should I continue?, let me know, here is a...
 
@@ -14,7 +14,7 @@ Remove these outright.
 **After:**
 > The French Revolution began in 1789 when a financial crisis and food shortages led to widespread unrest.
 
-## 23. Knowledge-limit disclaimers and guesses
+## 25. Knowledge-limit disclaimers and guesses
 
 **Watch for:** as of [date], up to my last training update, while specific details are limited, based on available information, not publicly available, not widely documented or disclosed, in the provided or available sources, maintains a low profile, keeps personal details private, likely [grew up, studied, began], it is believed that
 
@@ -32,7 +32,7 @@ Remove these outright.
 **After:**
 > The sources say nothing about her early life. (Or omit the section.)
 
-## 24. A heading repeated in the first sentence
+## 26. A heading repeated in the first sentence
 
 **Problem:** A heading is followed by a one-line paragraph that restates it before the real content begins. Remove the repeated sentence.
 
@@ -48,7 +48,7 @@ Remove these outright.
 >
 > When users hit a slow page, they leave.
 
-## 25. Writing about the document instead of its subject
+## 27. Writing about the document instead of its subject
 
 **Watch for:** what the text replaced ("was added to replace"); how it was assembled or sourced ("generated from", "compiled from", "anything unconfirmed is flagged rather than guessed"); a legend, layout, or order the reader can already see ("the table below compares", "this section is organized by owner").
 
