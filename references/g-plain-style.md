@@ -2,9 +2,9 @@
 
 People break these rules too, and each one makes the reader work harder for the same fact. Apply them to reference, technical, and explanatory text. In informal text, and wherever the writer's sample does otherwise, the Voice rules win.
 
-## 29. Fancy words, filler, and empty adverbs
+## 28. Fancy words, filler, and empty adverbs
 
-**Watch for:** utilize, leverage, facilitate, commence, endeavor, due to the fact that, the fact that, at this point in time, it is important to note that, it is worth noting that; significantly and dramatically where the text has the number. All of these are weak alone. In 180 passages written before 2022 and then reworked by current models, the models took out "in order to", "due to", and "additionally" far more often than they put them in, so one "leverage" or "it is worth noting that" usually marks a person. "Very", "really", and "in order to" are not tells: the best pre-2023 engineering posts use them more often than AI drafts do. Cut them only when they add nothing in a sentence you are already rewriting.
+**Watch for:** utilize, leverage, facilitate, commence, endeavor, due to the fact that, the fact that, at this point in time, it is important to note that, it is worth noting that; significantly and dramatically where the text has the number. "Very", "really", and "in order to" are not tells: the best pre-2023 engineering posts use them more often than AI drafts do. Cut them only when they add nothing in a sentence you are already rewriting.
 
 **Problem:** A long word or a filler phrase costs the reader more for the same meaning. Use the plain word: *use*, *help*, *start*, *try*, *to*, *because*, *now*. Cut the adverb, use a stronger verb, or give the number the adverb stands for when the text has it. *Significantly* keeps its statistical sense.
 
@@ -14,7 +14,7 @@ People break these rules too, and each one makes the reader work harder for the 
 **After:**
 > With the cache, latency dropped from 120 ms to 40 ms.
 
-## 30. Metaphor nouns and figurative verbs
+## 29. Metaphor nouns and figurative verbs
 
 **Watch for:** substrate, wedge, nexus, scaffolding, paradigm, ratchet, north star, flywheel, lever, and vector, primitive, harness, or surface used figuratively; unlock, unleash, supercharge, empower; code that "fights" or "lies". Everyday technical phrasing such as a network that "knows" a route or a tool that "surfaces" errors is fine.
 
@@ -26,7 +26,7 @@ People break these rules too, and each one makes the reader work harder for the 
 **After:**
 > Every webhook goes through the retry queue. The parser fails without a closing tag, and this change makes deploys faster.
 
-## 31. Rotating synonyms
+## 30. Rotating synonyms
 
 **Problem:** The text calls one thing by several names (the CLI, the tool, the utility, the program) to avoid repeating a word. The reader then wonders whether these are different things, and in technical text a different word usually does mean a different thing. Pick one name and repeat it, or use a pronoun when the referent is clear.
 
@@ -36,7 +36,7 @@ People break these rules too, and each one makes the reader work harder for the 
 **After:**
 > Install the CLI. Once the CLI is on your PATH, it reads its config from `~/.foo` and caches results there.
 
-## 32. False ranges
+## 31. False ranges
 
 **Watch for:** from X to Y, everything from X to Y, ranging from X to Y
 
@@ -48,7 +48,7 @@ People break these rules too, and each one makes the reader work harder for the 
 **After:**
 > The platform ingests logs. (Cut "team morale" unless the text says how the platform affects it.)
 
-## 33. Drumroll colons
+## 32. Drumroll colons
 
 **Watch for:** The answer is simple:, Here's the catch:, One problem:, The result:, The fix?
 
@@ -59,6 +59,16 @@ People break these rules too, and each one makes the reader work harder for the 
 
 **After:**
 > Cache the response, but expect it to go stale.
+
+## 33. Overloaded sentences
+
+**Problem:** Clauses pile up with *which*, *while*, *and*, and semicolons until the reader has to reread the sentence. Give each idea its own sentence, and split any sentence a reader would reread. Keep a long sentence that reads in one pass. Splitting must not drop a clause.
+
+**Before:**
+> The migration, which runs nightly and which moved off the main cluster last quarter while the team rewrote the scheduler, now takes 40 minutes, which is within budget.
+
+**After:**
+> The migration runs nightly. It moved off the main cluster last quarter, while the team rewrote the scheduler. It now takes 40 minutes, which is within budget.
 
 ## 34. Telegraphic notes
 

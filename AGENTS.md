@@ -28,6 +28,7 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 Keep `SKILL.md` and `README.md` in sync.
 
 - **Flags, not rewrites:** The skill must never change the user's text. A fix is one line that says what to change.
+- **Quality first:** A flag is right when acting on it makes the text better and loses no fact. Who wrote the text does not matter.
 - **Not a detector:** Never add an AI percentage, an authorship verdict, or a claim that the output passes AI detectors.
 - **Patterns:** Patterns are numbered from 1 without gaps, strongest first. A new tell earns a pattern only when no existing pattern already implies it; prefer folding it into an existing pattern. If you add, remove, or renumber a pattern, update the README tables, the README section title, every §reference, `PATTERN_COUNT` in `scripts/flags-to-sarif.py`, and `tests/fixtures/sample-flags.json`. The validator derives the count from the headings and checks the rest.
 - **Version:** Keep the same version in `SKILL.md` under `metadata.version`, the first `CHANGELOG.md` heading, `.claude-plugin/plugin.json`, and `.cursor-plugin/plugin.json`. Do not add a top-level `version` field to the skill.

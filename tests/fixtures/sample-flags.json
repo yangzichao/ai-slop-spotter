@@ -8,7 +8,7 @@
     },
     {
       "quote": "Additionally, the results \\emph{underscore} the pivotal role of preconditioning",
-      "pattern": 14,
+      "pattern": 13,
       "name": "Overused AI words",
       "fix": "Three list words in one sentence; say what the results show."
     },
@@ -20,7 +20,7 @@
     },
     {
       "quote": "This sentence is not in the file.",
-      "pattern": 15,
+      "pattern": 14,
       "name": "Inflated significance",
       "fix": "Never located."
     }

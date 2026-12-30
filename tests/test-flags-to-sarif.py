@@ -47,6 +47,6 @@ with tempfile.TemporaryDirectory() as folder:
     check([result["level"] for result in results] == ["warning", "note", "warning"],
           "levels must be warning for §1 to §6 and note otherwise")
     rule_ids = [rule["id"] for rule in log["runs"][0]["tool"]["driver"]["rules"]]
-    check(rule_ids == ["ai-tell-03", "ai-tell-04", "ai-tell-14"], f"rules: {rule_ids}")
+    check(rule_ids == ["ai-tell-03", "ai-tell-04", "ai-tell-13"], f"rules: {rule_ids}")
 
 print("flags-to-sarif.py passed")

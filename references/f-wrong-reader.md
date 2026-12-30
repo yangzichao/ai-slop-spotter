@@ -2,7 +2,7 @@
 
 A model writes for a reader who shares no context, because that fits the widest range of cases. A reply in a thread has a reader who already knows the background. Act on this pattern when you can see the surrounding conversation or when the text is clearly a reply; otherwise ask or leave it alone.
 
-## 28. Re-explaining what the reader knows
+## 27. Re-explaining what the reader knows
 
 **Watch for:** a short reply that restates the problem, walks through the diagnosis, and lays out the evidence before it reaches the decision; a query, command, or set of numbers included to prove a plan will work; background the other person wrote or already agreed to; the answer itself sitting in the last line.
 

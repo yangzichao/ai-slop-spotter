@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0
+
+- The skill now aims for better writing, not for finding text a model wrote. In a blind check, acting on a flag improved the text 85% of the time and hurt it 7% of the time. For 0.2.0 the figures were 48% and 40%, because it often told writers to cut a useful reason or link. If you use 0.2.0, update.
+- Every flag must pass a test: the paragraph with the fix made is better and has lost nothing.
+- §1 now covers only a passage that repeats what the text just said. A reason, a purpose, or a consequence stated nowhere else stays.
+- A fix now gives new wording to paste where it can, instead of "cut it".
+- Removed "Evenly finished paragraphs" and the rough-or-even step. They pointed at text a model had polished, even when it read well.
+- Brought back "Overloaded sentences" (§33). "Fancy words, filler, and empty adverbs" (§28) again earns a flag alone.
+- §8 to §33 of 0.2.0 are now §7 to §32.
+
 ## 0.2.0
 
 - Tuned for current models, which avoid "delve" and take dashes out. In a check on texts and models not used for tuning, 79% of flags landed on words a model wrote, up from 53%, and 4% of paragraphs by people got a flag, down from 21%. See "How it was tested" in the README.

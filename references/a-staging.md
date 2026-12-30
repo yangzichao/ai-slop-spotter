@@ -4,30 +4,33 @@ These are the strongest and most frequent tells in current model prose. Act on o
 
 ## 1. Explaining what the reader already sees
 
-**Watch for:** a tail clause that starts with ", so", ", which means", ", which makes", ", which lets", or ", and this"; a next sentence that starts with "This ensures", "This allows", "This makes", "As a result", "The result is that", "In other words", or "That is why"; "matters because", "matters for", "is important because", "is useful because"; a sentence that opens with "Because" and repeats the fact before it as the reason
+**Watch for:** a tail clause that starts with ", so", ", which means", ", which makes", or ", and this"; a next sentence that starts with "This ensures", "This means", "The result is that", "In other words", or "That is why"; a last sentence that sums up the two before it
 
-**Problem:** The writer states a fact and then says what it shows, why it counts, or what follows from it, though the reader saw that already. Each addition is true and harmless, which is why it survives editing. Together they make the text sound like a patient narrator. When models wrote up authors' notes, "matters" appeared about ten times as often as in the authors' own versions, and ", so" clauses about four times as often. Cut the addition. Keep a consequence that the reader could not work out, that a later step depends on, or that carries a number, a name, or a condition.
+**Problem:** The writer makes a point and then makes it again in other words. Each repeat is true and harmless, which is why it survives editing. Find the earlier words that already say it. If you find them, cut the repeat, or keep the clearer of the two. If you cannot find them, the passage is information: a reason, a purpose, a consequence, a limit, or how to read a number. Leave it, even when an expert could guess it.
 
-**Before (tail):**
-> The job retries three times and then stops, so a broken endpoint cannot keep it running forever.
+**Before (repeat):**
+> The job retries three times and then stops, so it does not retry forever.
 
 **After:**
 > The job retries three times and then stops.
 
-**Before (importance):**
-> The export takes four seconds. That speed matters because support agents run it while a customer waits on the phone.
+**Before (sum-up):**
+> The old index took nine minutes to build. The new one takes forty seconds. The new index is therefore much faster to build.
 
 **After:**
-> The export takes four seconds. Support agents run it while a customer waits on the phone.
+> The old index took nine minutes to build. The new one takes forty seconds.
 
-**Keep (the reader could not work it out):**
+**Keep (a consequence stated nowhere else):**
 > The key rotates every hour, so a stolen token works for at most two.
+
+**Keep (a purpose):**
+> The export runs before midnight, which gives support a fresh file each morning.
 
 ## 2. Staged run-up before the point
 
-**Watch for:** Let's dive in, let's explore, let's break this down, here's what you need to know, without further ado, heads up, quick note, Honestly?, Look, Here's the thing, The thing is, Let's be honest, Real talk, and casual versions such as "one thing that bit me, so pay attention"; "the part" in place of a named thing: the hard part is, the new part is that, the part that matters is, the part worth X; an announcing topic sentence: "Several limitations deserve attention.", "Migration is where many projects stall.", "This index differs in an important way.", "Feedback was the next concern."
+**Watch for:** Let's dive in, let's explore, let's break this down, here's what you need to know, without further ado, heads up, quick note, Honestly?, Look, Here's the thing, The thing is, Let's be honest, Real talk, and casual versions such as "one thing that bit me, so pay attention"; "the part" in place of a named thing: the hard part is, the new part is that, the part that matters is, the part worth X; an announcing topic sentence with nothing else in it: "Several limitations deserve attention.", "This index differs in an important way.", "That worry is fair."
 
-**Problem:** The writer announces the point or stages a moment of candor instead of making the point. Remove the run-up, not just its tone. A tutorial step such as "Let's look at the source" or "Let's start with an example" that goes straight into the thing is not a run-up; leave it. "Honestly" or "look" inside a casual sentence is ordinary; the tell is the standalone opener before a routine claim. "The part" does the same work: "the hard part is X" stages X, and "the part worth sharing" points at something the text never names. Name the thing, or state X directly. Leave a literal part alone, such as one part of a multipart upload.
+**Problem:** The writer announces the point or stages a moment of candor instead of making the point. Remove the run-up, not just its tone. Keep a topic sentence that makes a claim, names the subject, or says how this paragraph follows from the last one: without it the reader has to guess what the details are for. A tutorial step such as "Let's look at the source" or "Let's start with an example" that goes straight into the thing is not a run-up; leave it. "Honestly" or "look" inside a casual sentence is ordinary; the tell is the standalone opener before a routine claim. "The part" does the same work: "the hard part is X" stages X, and "the part worth sharing" points at something the text never names. Name the thing, or state X directly. Leave a literal part alone, such as one part of a multipart upload.
 
 **Before:**
 > Let's dive into how caching works in Next.js. Here's what you need to know.
@@ -36,10 +39,10 @@ These are the strongest and most frequent tells in current model prose. Act on o
 > Next.js caches data at multiple layers, including request memoization, the data cache, and the router cache.
 
 **Before (announcing topic sentence):**
-> Audit logging completes the picture. Every allowed and denied request should leave a record.
+> Backups are the next piece of the puzzle. The database is copied to a second region every six hours.
 
 **After:**
-> Every allowed and denied request should leave a record.
+> The database is copied to a second region every six hours.
 
 **Before (staged candor):**
 > Is it worth the price? Honestly? It depends on how often you'll use it.

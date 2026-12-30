@@ -2,19 +2,7 @@
 
 Shapes and punctuation applied everywhere, whether or not the meaning asks for them.
 
-## 7. Evenly finished paragraphs
-
-**Watch for:** three or more sentences in a row that are all complete, 12 to 30 words long, and joined by a neat connective; a "however" or "therefore" tucked after the subject; subordinate clauses that all sit in the textbook place; no contraction, slip, aside, doubled word, or sentence that runs on
-
-**Problem:** A person's paragraph has a grain: one sentence too long, a word used twice, a jump, an opinion. A paragraph that a model reworked has been sanded. Each sentence is right and none is anyone's. No single phrase is wrong, so the fix is to put the grain back: point to the sentence that lost the most and say what wording, order, or detail to restore. A careful editor also writes clean paragraphs, so one rough mark is enough to leave the paragraph alone.
-
-**Before:**
-> The scheduler assigns each job to a single worker so that no file is processed twice. It also records the start time of every job, which makes slow jobs easier to identify. When a worker fails, its jobs are returned to the queue and assigned again.
-
-**After (only the writer can supply the detail; never invent it):**
-> Each job goes to one worker, so no file is processed twice. We log start times because one customer's import once ran for nine hours and nobody noticed. If a worker dies, its jobs go back in the queue.
-
-## 8. Forced triads
+## 7. Forced triads
 
 **Problem:** Ideas arrive in threes to sound complete, whether the meaning has three parts or not. The tell can be one sentence ("innovation, inspiration, and insights"), three parallel examples, or three short facts followed by a lesson. Check that each item adds a distinct idea. Merge examples, develop the strongest one, or vary the structure when they do not. Keep three real items when the meaning needs three.
 
@@ -30,7 +18,7 @@ Shapes and punctuation applied everywhere, whether or not the meaning asks for t
 **After:**
 > A career can look promising and still fail, and the same goes for a relationship or a skill that took years to learn. These decisions rarely explain themselves.
 
-## 9. Repeated sentence openings
+## 8. Repeated sentence openings
 
 **Problem:** Several sentences in a row start with the same subject, often *she* or *he*. Merge the sentences, change the subject, or begin with the action. Do not ban the repeated word; a remaining sentence may still start with "She." Writers also repeat an opening on purpose for rhythm, as in "She came. She saw. She conquered."
 
@@ -40,7 +28,7 @@ Shapes and punctuation applied everywhere, whether or not the meaning asks for t
 **After:**
 > She noted the door and its lock, then filed both away.
 
-## 10. Dashes as the universal connector
+## 9. Dashes as the universal connector
 
 **Rule:** Dashes are *weak alone*. In a study of 2,000 company engineering posts, about half of the best pre-2023 posts used em dashes, and they used them more than weak posts did. What separates AI drafts is the rate: more than 5 dashes per 1,000 words in 8% of the best posts against 35% of AI-lab posts from 2023 on. Act when the text passes that rate, or when a dash stages a reveal ("It worked — mostly."). With a writer's sample, match the sample's rate. When you act, replace a dash with a period, comma, colon, or parentheses, or rewrite the sentence. Most dashes become a period or a comma; do not swap every dash for parentheses. This includes spaced dashes and double hyphens (` -- `) used as dashes. Leave dashes and hyphens inside code blocks, inline code, commands, paths, and URLs alone, and never change an en dash in a number or date range (2010–2012, 20–40 hours).
 
@@ -52,7 +40,7 @@ Shapes and punctuation applied everywhere, whether or not the meaning asks for t
 **After:**
 > The new policy, announced without warning, affects thousands of workers. The changes, long overdue according to critics, will take effect immediately.
 
-## 11. Stacked qualifiers
+## 10. Stacked qualifiers
 
 **Watch for:** to be fair, it's also possible, could potentially, might arguably, in some cases it may, this is an inference
 
@@ -64,7 +52,7 @@ Shapes and punctuation applied everywhere, whether or not the meaning asks for t
 **After:**
 > The policy may affect outcomes.
 
-## 12. Hyphenated pairs everywhere
+## 11. Hyphenated pairs everywhere
 
 **Watch for:** high-quality, well-known, well-documented, long-term, real-time, client-facing after the noun they describe
 
@@ -76,7 +64,7 @@ Shapes and punctuation applied everywhere, whether or not the meaning asks for t
 **After:**
 > The report is high quality, the process is well documented, and the plan is long term.
 
-## 13. Passive voice and missing subjects
+## 12. Passive voice and missing subjects
 
 **Problem:** The text hides who acts or drops the subject. Use active voice when it makes the actor and action clearer. *Weak alone.*
 
